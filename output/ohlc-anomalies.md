@@ -600,6 +600,7 @@ vao dau pack cua ma tuong ung.
 - VIC 2009-02-24: High (1.391) < max(Open,Close) (1.4612)
 - VJC 2019-08-30: High (101.534) < max(Open,Close) (101.842)
 - VJC 2019-07-15: High (100.304) < max(Open,Close) (101.073)
+- VNINDEX 2026-12-01: Low (1644.71) > min(Open,Close) (166.07)
 - VNINDEX 2026-06-08: Low (1879.31) > High (1822.95)
 - VNINDEX 2025-11-25: High (1660.36) < max(Open,Close) (1670.08)
 - VNINDEX 2025-05-08: High (1253.31) < max(Open,Close) (1269.8)

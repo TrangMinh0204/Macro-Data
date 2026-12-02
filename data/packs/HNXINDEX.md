@@ -1,29 +1,29 @@
 ---
 ma: HNXINDEX
-ngay_du_lieu_gan_nhat: 2026-11-27
-so_phien_daily: 5145
+ngay_du_lieu_gan_nhat: 2026-12-01
+so_phien_daily: 5147
 ---
 
 # Price Pack — HNXINDEX
 
 ## Chi bao tinh san
-- MA20/50/200: 246.94 / 257.88 / 270.25
-- RSI14: 9.7
-- Volume/MA20vol: 0.79x
+- MA20/50/200: 244.46 / 255.96 / 269.70
+- RSI14: 9.6
+- Volume/MA20vol: 0.66x
 - 52w High/Low (dieu chinh): 339.91 / 154.76
-- OBV: 29608995713 (huong 20 phien: giam)
-- VPT: 66606880 (huong 20 phien: giam)
-- MFI14: 27.8
+- OBV: 29610012354 (huong 20 phien: giam)
+- VPT: 66517349 (huong 20 phien: giam)
+- MFI14: 19.0
 
 ## Cloudbank metrics (Bulkowski Ch.18)
-- 30-week SMA: 275.98 | Gia hien tai vs SMA: -17.34%
-- ATH (theo lich su co du lieu): 500.09 | Drawdown tu ATH: -54.39%
-- ATL: 15.35 | Hoi phuc tu ATL: 1386.06%
+- 30-week SMA: 275.34 | Gia hien tai vs SMA: -17.44%
+- ATH (theo lich su co du lieu): 500.09 | Drawdown tu ATH: -54.55%
+- ATL: 15.35 | Hoi phuc tu ATL: 1380.85%
 
 ## Cup with Handle metrics (proxy)
-- Khoang cach toi 52w high: -32.89%
-- Do sau tu rim (dinh 90 phien gan nhat): -22.30%
-- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 28.14%
+- Khoang cach toi 52w high: -33.13%
+- Do sau tu rim (dinh 90 phien gan nhat): -22.58%
+- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 29.79%
 
 ## Swing points (ZigZag 5%) — 30 pivot gan nhat
 - 2023-09-12 H 256.32
@@ -55,7 +55,7 @@ so_phien_daily: 5145
 - 2026-06-18 H 336.16
 - 2026-07-27 L 269.35
 - 2026-08-05 H 293.59
-- 2026-11-26 L 226.57 (chua xac nhan)
+- 2026-11-30 L 226.30 (chua xac nhan)
 
 ## Ma tran ty le Fibonacci (7 pivot gan nhat)
 Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6/127.2/161.8% de nhan dien harmonic (viec nay thuoc skill, khong phai script).
@@ -63,11 +63,9 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 - L3/L2 (L2026-06-05 -> H2026-06-18): 178.9%
 - L4/L3 (H2026-06-18 -> L2026-07-27): 157.7%
 - L5/L4 (L2026-07-27 -> H2026-08-05): 36.3%
-- L6/L5 (H2026-08-05 -> L2026-11-26): 276.5%
+- L6/L5 (H2026-08-05 -> L2026-11-30): 277.6%
 
 ## Daily — 60 phien gan nhat (date,O,H,L,C,V)
-260904,282.21,284.05,280.90,282.53,33.4M
-260907,275.85,283.90,275.81,280.60,33.2M
 260908,280.46,282.46,279.54,281.11,30.7M
 260909,281.20,281.87,278.47,279.48,26.3M
 260910,279.57,279.71,277.29,278.37,25.5M
@@ -125,10 +123,11 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261123,234.00,234.03,230.38,232.23,32.8M
 261125,229.76,230.50,227.12,227.46,40.2M
 261126,224.50,228.79,223.67,226.57,57.9M
-261127,229.12,231.34,227.26,228.11,36.8M
+261127,229.12,231.34,227.26,228.11,32.1M
+261130,228.55,229.59,225.40,226.30,23.9M
+261201,226.24,228.35,225.00,227.31,29.7M
 
 ## Weekly — 52 tuan gan nhat (date,O,H,L,C,V)
-251128,263.49,264.91,256.51,259.91,259.4M
 251205,260.29,264.80,255.41,260.65,283.1M
 251212,260.80,261.58,249.78,250.09,260.4M
 251219,249.87,256.42,248.05,253.97,259.2M
@@ -179,10 +178,10 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261106,252.76,260.17,246.30,256.73,283.7M
 261113,256.70,257.88,252.74,254.98,240.2M
 261120,254.71,259.35,233.23,234.59,207.2M
-261127,234.00,234.03,223.67,228.11,167.8M
+261127,234.00,234.03,223.67,228.11,163.0M
+261201,228.55,229.59,225.00,227.31,53.6M
 
 ## Monthly — 60 thang gan nhat (date,O,H,L,C,V)
-211231,458.05,474.18,432.99,473.99,2751.1M
 220128,473.99,500.09,395.24,416.73,2013.3M
 220228,416.73,444.38,415.12,440.42,1335.0M
 220331,440.42,465.59,434.07,449.62,2844.2M
@@ -241,7 +240,8 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 260828,277.02,301.37,275.77,284.77,827.1M
 260930,284.67,285.17,168.90,268.66,714.9M
 261030,271.82,272.71,154.76,252.74,950.8M
-261127,252.76,260.17,223.67,228.11,898.9M
+261130,252.76,260.17,223.67,226.30,918.0M
+261201,226.24,228.35,225.00,227.31,29.7M
 
 ## Gioi han
 - Pack nay CHI co du lieu gia (khong co EPS/BVPS/BCTC) — phan dinh gia Graham dung file rieng data/packs/{MA}-fund.md (T4b, doc tu file Excel Vietstock user upload).
