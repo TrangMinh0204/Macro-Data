@@ -1,39 +1,39 @@
 ---
-ngay_du_lieu: 2026-12-01
+ngay_du_lieu: 2026-12-02
 nguon: gia_dieu_chinh=OK, index=OK
 ---
 
-# Market Snapshot — 2026-12-01
+# Market Snapshot — 2026-12-02
 
-**VNINDEX**: 166.07 (-89.95%)
-**HNX-INDEX**: 227.31 (+0.45%)
-**VN30 (xap xi, TB gian don 30 ma, KHONG phai index chinh thuc vi thieu trong so free-float)**: +1.32%
+**VNINDEX**: 1,669.74 (-0.38%)
+**HNX-INDEX**: 225.36 (-0.86%)
+**VN30 (xap xi, TB gian don 30 ma, KHONG phai index chinh thuc vi thieu trong so free-float)**: -0.73%
 
 ## Do rong thi truong (ma tang/giam/dung)
-- HOSE: tang 450 / giam 248 / dung 108 (quet 2779 ma)
-- HNX: tang 71 / giam 51 / dung 53 (quet 379 ma)
-- UPCOM: tang 118 / giam 90 / dung 71 (quet 1124 ma)
+- HOSE: tang 278 / giam 402 / dung 125 (quet 2779 ma)
+- HNX: tang 54 / giam 63 / dung 56 (quet 379 ma)
+- UPCOM: tang 88 / giam 101 / dung 70 (quet 1124 ma)
 
 ## Top 10 khoi luong HOSE
-- TCB: 38,303,200 cp, gia 21.60
-- SHB: 26,000,100 cp, gia 10.45
-- VIX: 22,007,300 cp, gia 12.10
-- VPB: 16,356,300 cp, gia 20.70
-- MBB: 16,071,900 cp, gia 18.70
-- HPG: 14,160,200 cp, gia 20.30
-- HDB: 13,326,100 cp, gia 21.35
-- FPT: 11,809,100 cp, gia 45.60
-- TPB: 11,737,600 cp, gia 12.45
-- SSI: 9,398,700 cp, gia 19.25
+- MBB: 26,519,900 cp, gia 18.55
+- SHB: 24,434,000 cp, gia 10.30
+- ACB: 19,832,500 cp, gia 20.35
+- VIX: 19,601,900 cp, gia 11.95
+- TCB: 13,794,200 cp, gia 21.20
+- MSB: 13,625,700 cp, gia 16.35
+- FPT: 10,776,500 cp, gia 45.10
+- HDB: 10,719,000 cp, gia 21.20
+- SSI: 9,468,900 cp, gia 18.95
+- VPB: 8,645,700 cp, gia 20.10
 
 ## Tong khoi luong / gia tri toan thi truong
-- Tong KL: 569,336,400 cp
-- Tong GT (uoc tinh, don vi nghin dong x cp): 10,224,168,463
+- Tong KL: 530,787,000 cp
+- Tong GT (uoc tinh, don vi nghin dong x cp): 9,985,923,419
 
 ## Ro Vingroup (VIC, VHM, VRE, VPL) — theo doi song song VNINDEX
-- VIC: +3.04%
-- VHM: +1.37%
-- VRE: +0.21%
+- VIC: +0.30%
+- VHM: +0.00%
+- VRE: +0.42%
 - VPL: +0.00%
-- Trung binh gian don ro Vin: +1.16%
-- ⚠️ CO PHAN KY: ro Vin va VNINDEX nguoc chieu nhau (lech 91.11pp) — kiem tra kha nang 'xanh vo do long'.
+- Trung binh gian don ro Vin: +0.18%
+- ⚠️ CO PHAN KY: ro Vin va VNINDEX nguoc chieu nhau (lech 0.56pp) — kiem tra kha nang 'xanh vo do long'.
