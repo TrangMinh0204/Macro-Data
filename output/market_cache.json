@@ -1,20 +1,20 @@
 {
  "gold": {
-  "xau_usd": 3637.95,
-  "xag_usd": 43.58,
+  "xau_usd": 3791.41,
+  "xag_usd": 46.27,
   "sjc_vnd": null,
   "sjc_buy": null,
   "source": "gold-api.com",
-  "cached_at": "2026-12-04 20:30 ICT"
+  "cached_at": "2026-12-05 04:50 ICT"
  },
  "vnindex": {
-  "vnindex": 2027.0,
+  "vnindex": 2026.0,
   "vnindex_change": null,
   "vnindex_pct": null,
   "hnx": null,
   "hnx_change": null,
   "total_value_bn": null,
   "source": "CafeF Jina (fallback, chưa xác thực change/pct)",
-  "cached_at": "2026-12-03 06:58 ICT"
+  "cached_at": "2026-12-05 04:50 ICT"
  }
 }
