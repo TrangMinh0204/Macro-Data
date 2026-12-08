@@ -6,7 +6,7 @@ y sua) — day chi la canh bao de biet ma nao/ngay nao can than trong khi
 phan tich nen/order flow. T4 (Price Pack) doc file nay de chen canh bao
 vao dau pack cua ma tuong ung.
 
-- BID 2015-03-20: High (7.5456) < max(Open,Close) (7.5875)
+- BID 2015-03-20: High (6.3954) < max(Open,Close) (6.4309)
 - BSR 2018-07-31: Low (14.6842) > min(Open,Close) (14.4981)
 - BVS 2025-05-05: Co gia <= 0 (O=29.6856 H=0 L=29.1974 C=29.4903)
 - BVS 2009-03-26: Low (7.6621) > min(Open,Close) (7.4594)
@@ -127,9 +127,6 @@ vao dau pack cua ma tuong ung.
 - HDG 2015-03-19: High (4.2978) < max(Open,Close) (4.4486)
 - HHS 2025-05-07: High (11.4) < max(Open,Close) (11.45)
 - HHS 2019-08-07: Low (2.247) > min(Open,Close) (2.2171)
-- HNX-INDEX 2026-10-20: High (159.75) < max(Open,Close) (257.96)
-- HNX-INDEX 2026-10-05: Low (266.18) > High (169.62)
-- HNX-INDEX 2026-09-29: High (172.27) < max(Open,Close) (271.26)
 - HNX-INDEX 2025-08-01: Low (262.88) > min(Open,Close) (255.74)
 - HNX-INDEX 2025-07-16: Low (239.78) > High (3)
 - HNX-INDEX 2025-06-03: Low (465.08) > min(Open,Close) (226.8)
@@ -600,7 +597,6 @@ vao dau pack cua ma tuong ung.
 - VIC 2009-02-24: High (1.391) < max(Open,Close) (1.4612)
 - VJC 2019-08-30: High (101.534) < max(Open,Close) (101.842)
 - VJC 2019-07-15: High (100.304) < max(Open,Close) (101.073)
-- VNINDEX 2026-06-08: Low (1879.31) > High (1822.95)
 - VNINDEX 2025-11-25: High (1660.36) < max(Open,Close) (1670.08)
 - VNINDEX 2025-05-08: High (1253.31) < max(Open,Close) (1269.8)
 - VNINDEX 2021-06-17: High (1353.84) < max(Open,Close) (1359.92)
