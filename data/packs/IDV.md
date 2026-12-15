@@ -1,7 +1,7 @@
 ---
 ma: IDV
-ngay_du_lieu_gan_nhat: 2026-12-10
-so_phien_daily: 3449
+ngay_du_lieu_gan_nhat: 2026-12-14
+so_phien_daily: 3451
 ---
 
 # Price Pack — IDV
@@ -12,27 +12,26 @@ Phat hien dong O/H/L/C bat thuong tu nguon CafeF cho ma nay — KHONG dung cac n
 - 2018-07-31: Low (8.9333) > High (8.9051)
 
 ## Chi bao tinh san
-- MA20/50/200: 21.38 / 21.43 / 22.03
-- RSI14: 31.6
-- Volume/MA20vol: 0.83x
+- MA20/50/200: 21.26 / 21.39 / 22.00
+- RSI14: 26.3
+- Volume/MA20vol: 2.96x
 - 52w High/Low (dieu chinh): 25.10 / 19.00
 - Dinh/day 52w (CHUA dieu chinh, muc gia tam ly): 28.40 / 20.00
-- OBV: 660838 (huong 20 phien: giam)
-- VPT: 160595 (huong 20 phien: giam)
-- MFI14: 10.3
+- OBV: 670838 (huong 20 phien: giam)
+- VPT: 160612 (huong 20 phien: giam)
+- MFI14: 27.0
 
 ## Cloudbank metrics (Bulkowski Ch.18)
-- 30-week SMA: 21.49 | Gia hien tai vs SMA: -2.75%
-- ATH (theo lich su co du lieu): 37.30 | Drawdown tu ATH: -43.97%
-- ATL: 0.55 | Hoi phuc tu ATL: 3723.64%
+- 30-week SMA: 21.41 | Gia hien tai vs SMA: -3.32%
+- ATH (theo lich su co du lieu): 37.30 | Drawdown tu ATH: -44.50%
+- ATL: 0.55 | Hoi phuc tu ATL: 3687.05%
 
 ## Cup with Handle metrics (proxy)
-- Khoang cach toi 52w high: -16.73%
-- Do sau tu rim (dinh 90 phien gan nhat): -4.13%
-- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 3.71%
+- Khoang cach toi 52w high: -17.53%
+- Do sau tu rim (dinh 90 phien gan nhat): -5.05%
+- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 1.79%
 
 ## Swing points (ZigZag 5%) — 30 pivot gan nhat
-- 2023-02-27 L 15.31
 - 2023-04-03 H 17.37
 - 2023-04-11 L 16.49
 - 2023-06-26 H 23.38
@@ -61,19 +60,18 @@ Phat hien dong O/H/L/C bat thuong tu nguon CafeF cho ma nay — KHONG dung cac n
 - 2026-07-16 L 21.50
 - 2026-07-21 H 22.60
 - 2026-08-13 L 20.00
-- 2026-11-06 H 21.80 (chua xac nhan)
+- 2026-11-06 H 21.80
+- 2026-12-11 L 20.60 (chua xac nhan)
 
 ## Ma tran ty le Fibonacci (7 pivot gan nhat)
 Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6/127.2/161.8% de nhan dien harmonic (viec nay thuoc skill, khong phai script).
-- L2/L1 (L2026-03-09 -> H2026-03-13): 74.6%
-- L3/L2 (H2026-03-13 -> L2026-07-16): 102.8%
-- L4/L3 (L2026-07-16 -> H2026-07-21): 45.8%
-- L5/L4 (H2026-07-21 -> L2026-08-13): 236.4%
-- L6/L5 (L2026-08-13 -> H2026-11-06): 69.2%
+- L2/L1 (H2026-03-13 -> L2026-07-16): 102.8%
+- L3/L2 (L2026-07-16 -> H2026-07-21): 45.8%
+- L4/L3 (H2026-07-21 -> L2026-08-13): 236.4%
+- L5/L4 (L2026-08-13 -> H2026-11-06): 69.2%
+- L6/L5 (H2026-11-06 -> L2026-12-11): 66.7%
 
 ## Daily — 60 phien gan nhat (date,O,H,L,C,V)
-260917,21.00,21.20,21.00,21.20,2K
-260918,21.20,21.30,21.10,21.20,3K
 260921,21.20,21.30,21.20,21.20,27K
 260922,21.20,21.40,21.20,21.20,4K
 260923,21.20,21.50,21.20,21.30,7K
@@ -132,9 +130,10 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261208,20.90,20.90,20.80,20.80,4K
 261209,20.80,20.80,20.00,20.80,12K
 261210,21.00,21.60,20.80,20.90,4K
+261211,20.80,20.80,20.60,20.60,3K
+261214,20.60,20.90,20.60,20.70,13K
 
 ## Weekly — 52 tuan gan nhat (date,O,H,L,C,V)
-251212,23.30,23.55,23.05,23.13,72K
 251219,23.39,23.39,22.17,22.96,29K
 251226,22.70,23.39,22.70,22.96,96K
 251231,23.13,23.31,22.87,23.31,10K
@@ -185,7 +184,8 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261120,22.00,22.00,21.00,21.40,22K
 261127,21.80,21.80,20.80,21.50,20K
 261204,21.10,21.30,20.00,21.10,8K
-261210,21.00,21.60,20.00,20.90,23K
+261211,21.00,21.60,20.00,20.60,26K
+261214,20.60,20.90,20.60,20.70,13K
 
 ## Monthly — 60 thang gan nhat (date,O,H,L,C,V)
 220128,27.50,31.00,26.53,27.58,631K
@@ -247,7 +247,7 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 260930,21.10,21.70,19.40,21.70,214K
 261030,21.70,23.30,21.00,21.60,126K
 261130,21.60,23.70,20.80,21.10,119K
-261210,20.00,21.60,20.00,20.90,31K
+261214,20.00,21.60,20.00,20.70,48K
 
 ## Gioi han
 - Pack nay CHI co du lieu gia (khong co EPS/BVPS/BCTC) — phan dinh gia Graham dung file rieng data/packs/{MA}-fund.md (T4b, doc tu file Excel Vietstock user upload).

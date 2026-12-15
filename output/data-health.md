@@ -1,7 +1,7 @@
 # Data Health — Job B (tu dong, khong sua tay)
 
 - Trang thai lan chay gan nhat: **OK — da cache thanh cong**
-- Ngay du lieu muc tieu lan nay: 2026-12-10
+- Ngay du lieu muc tieu lan nay: 2026-12-14
 - Cache VNINDEX truoc lan chay nay: 2026-12-10
 - Chi tiet: Coverage 98.6%, 76 file.
 
