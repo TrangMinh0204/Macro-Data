@@ -1,39 +1,39 @@
 ---
-ngay_du_lieu: 2026-12-17
+ngay_du_lieu: 2026-12-18
 nguon: gia_dieu_chinh=OK, index=OK
 ---
 
-# Market Snapshot — 2026-12-17
+# Market Snapshot — 2026-12-18
 
-**VNINDEX**: 1,648.63 (-0.54%)
-**HNX-INDEX**: 236.39 (+2.41%)
-**VN30 (xap xi, TB gian don 30 ma, KHONG phai index chinh thuc vi thieu trong so free-float)**: -0.72%
+**VNINDEX**: 1,643.33 (-0.32%)
+**HNX-INDEX**: 239.75 (+1.42%)
+**VN30 (xap xi, TB gian don 30 ma, KHONG phai index chinh thuc vi thieu trong so free-float)**: -0.19%
 
 ## Do rong thi truong (ma tang/giam/dung)
-- HOSE: tang 212 / giam 424 / dung 146 (quet 2802 ma)
-- HNX: tang 63 / giam 71 / dung 45 (quet 328 ma)
-- UPCOM: tang 106 / giam 103 / dung 80 (quet 1113 ma)
+- HOSE: tang 205 / giam 461 / dung 139 (quet 2803 ma)
+- HNX: tang 54 / giam 71 / dung 60 (quet 328 ma)
+- UPCOM: tang 125 / giam 131 / dung 103 (quet 1113 ma)
 
 ## Top 10 khoi luong HOSE
-- PNJ: 20,837,000 cp, gia 14.80
-- VIX: 14,426,900 cp, gia 11.95
-- SHB: 12,891,900 cp, gia 10.25
-- TCB: 11,913,200 cp, gia 20.40
-- HPG: 11,231,300 cp, gia 19.90
-- MBB: 9,936,700 cp, gia 18.05
-- HDB: 9,684,800 cp, gia 20.30
-- NVL: 9,475,000 cp, gia 10.00
-- VPB: 8,793,900 cp, gia 19.95
-- ACB: 7,927,000 cp, gia 19.50
+- VIX: 25,577,800 cp, gia 11.75
+- SHB: 22,795,400 cp, gia 10.20
+- BSR: 20,282,900 cp, gia 22.00
+- DCL: 18,432,200 cp, gia 10.50
+- MBB: 15,228,500 cp, gia 17.75
+- KOS: 14,886,700 cp, gia 2.87
+- HPG: 13,925,300 cp, gia 19.80
+- MSB: 12,795,900 cp, gia 15.90
+- DXG: 11,882,600 cp, gia 9.61
+- SSI: 10,999,300 cp, gia 18.10
 
 ## Tong khoi luong / gia tri toan thi truong
-- Tong KL: 493,478,300 cp
-- Tong GT (uoc tinh, don vi nghin dong x cp): 8,092,139,223
+- Tong KL: 630,013,700 cp
+- Tong GT (uoc tinh, don vi nghin dong x cp): 10,381,485,214
 
 ## Ro Vingroup (VIC, VHM, VRE, VPL) — theo doi song song VNINDEX
-- VIC: +0.12%
-- VHM: -2.28%
-- VRE: +0.43%
-- VPL: -4.05%
-- Trung binh gian don ro Vin: -1.44%
+- VIC: -0.33%
+- VHM: -0.54%
+- VRE: -1.51%
+- VPL: -1.41%
+- Trung binh gian don ro Vin: -0.95%
 - Khong co phan ky dang chu y voi VNINDEX.
