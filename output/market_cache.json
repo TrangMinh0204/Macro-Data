@@ -1,11 +1,11 @@
 {
  "gold": {
-  "xau_usd": 3591.53,
-  "xag_usd": 41.24,
+  "xau_usd": 3605.38,
+  "xag_usd": 41.61,
   "sjc_vnd": null,
   "sjc_buy": null,
   "source": "gold-api.com",
-  "cached_at": "2026-12-23 01:53 ICT"
+  "cached_at": "2026-12-23 06:42 ICT"
  },
  "vnindex": {
   "vnindex": 2027.0,
