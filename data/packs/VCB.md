@@ -1,7 +1,7 @@
 ---
 ma: VCB
-ngay_du_lieu_gan_nhat: 2026-12-23
-so_phien_daily: 4362
+ngay_du_lieu_gan_nhat: 2026-12-28
+so_phien_daily: 4365
 ---
 
 # Price Pack — VCB
@@ -13,24 +13,24 @@ Phat hien dong O/H/L/C bat thuong tu nguon CafeF cho ma nay — KHONG dung cac n
 - 2019-07-19: Low (32.4242) > min(Open,Close) (32.212)
 
 ## Chi bao tinh san
-- MA20/50/200: 48.09 / 51.85 / 57.46
-- RSI14: 26.4
-- Volume/MA20vol: 1.16x
-- 52w High/Low (dieu chinh): 78.15 / 44.85
-- Dinh/day 52w (CHUA dieu chinh, muc gia tam ly): 76.00 / 45.00
-- OBV: 240901870 (huong 20 phien: giam)
-- VPT: 12196527 (huong 20 phien: giam)
-- MFI14: 32.2
+- MA20/50/200: 47.24 / 51.08 / 57.22
+- RSI14: 21.0
+- Volume/MA20vol: 1.10x
+- 52w High/Low (dieu chinh): 78.15 / 42.85
+- Dinh/day 52w (CHUA dieu chinh, muc gia tam ly): 76.00 / 42.85
+- OBV: 224236970 (huong 20 phien: giam)
+- VPT: 11925892 (huong 20 phien: giam)
+- MFI14: 22.4
 
 ## Cloudbank metrics (Bulkowski Ch.18)
-- 30-week SMA: 56.33 | Gia hien tai vs SMA: -20.11%
-- ATH (theo lich su co du lieu): 78.15 | Drawdown tu ATH: -42.42%
-- ATL: 4.36 | Hoi phuc tu ATL: 932.30%
+- 30-week SMA: 55.68 | Gia hien tai vs SMA: -23.04%
+- ATH (theo lich su co du lieu): 78.15 | Drawdown tu ATH: -45.17%
+- ATL: 4.36 | Hoi phuc tu ATL: 882.98%
 
 ## Cup with Handle metrics (proxy)
-- Khoang cach toi 52w high: -42.42%
-- Do sau tu rim (dinh 90 phien gan nhat): -25.37%
-- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 11.51%
+- Khoang cach toi 52w high: -45.17%
+- Do sau tu rim (dinh 90 phien gan nhat): -28.94%
+- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 10.37%
 
 ## Swing points (ZigZag 5%) — 30 pivot gan nhat
 - 2022-08-30 H 47.95
@@ -62,7 +62,7 @@ Phat hien dong O/H/L/C bat thuong tu nguon CafeF cho ma nay — KHONG dung cac n
 - 2026-08-03 H 60.80
 - 2026-08-19 L 57.40
 - 2026-08-26 H 60.30
-- 2026-12-23 L 45.00 (chua xac nhan)
+- 2026-12-28 L 42.85 (chua xac nhan)
 
 ## Ma tran ty le Fibonacci (7 pivot gan nhat)
 Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6/127.2/161.8% de nhan dien harmonic (viec nay thuoc skill, khong phai script).
@@ -70,12 +70,9 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 - L3/L2 (L2026-07-23 -> H2026-08-03): 65.6%
 - L4/L3 (H2026-08-03 -> L2026-08-19): 50.0%
 - L5/L4 (L2026-08-19 -> H2026-08-26): 85.3%
-- L6/L5 (H2026-08-26 -> L2026-12-23): 527.6%
+- L6/L5 (H2026-08-26 -> L2026-12-28): 601.7%
 
 ## Daily — 60 phien gan nhat (date,O,H,L,C,V)
-260930,58.30,58.50,58.00,58.00,2.2M
-261001,58.00,58.20,57.60,57.60,3.2M
-261002,57.60,57.60,57.10,57.10,3.5M
 261005,57.10,57.40,56.90,57.00,2.4M
 261006,56.90,57.40,56.00,57.30,4.5M
 261007,57.50,57.50,56.90,57.20,1.9M
@@ -133,9 +130,11 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261221,46.90,47.05,45.05,45.30,7.8M
 261222,45.20,46.15,45.10,45.40,5.9M
 261223,45.50,45.60,44.85,45.00,5.1M
+261224,44.80,45.40,44.05,44.05,6.3M
+261225,44.15,44.65,43.65,43.95,5.4M
+261228,43.90,44.60,42.85,42.85,5.1M
 
 ## Weekly — 52 tuan gan nhat (date,O,H,L,C,V)
-251226,57.22,57.61,56.13,56.63,17.8M
 251231,56.92,57.61,56.63,57.02,7.6M
 260109,57.02,67.44,56.12,67.44,80.3M
 260116,69.32,78.15,69.02,72.39,108.0M
@@ -186,7 +185,8 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261204,49.80,50.90,49.10,49.80,15.9M
 261211,49.90,50.60,47.00,48.00,22.9M
 261218,48.20,48.50,46.70,46.70,21.5M
-261223,46.90,47.05,44.85,45.00,18.8M
+261225,46.90,47.05,43.65,43.95,30.4M
+261228,43.90,44.60,42.85,42.85,5.1M
 
 ## Monthly — 60 thang gan nhat (date,O,H,L,C,V)
 220128,44.05,53.53,43.44,49.63,33.1M
@@ -248,7 +248,7 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 260930,59.60,61.00,57.60,58.00,95.4M
 261030,58.00,58.40,55.50,56.30,71.5M
 261130,56.10,56.20,48.95,49.70,97.4M
-261223,49.75,50.90,44.85,45.00,75.6M
+261228,49.75,50.90,42.85,42.85,92.3M
 
 ## Gioi han
 - Pack nay CHI co du lieu gia (khong co EPS/BVPS/BCTC) — phan dinh gia Graham dung file rieng data/packs/{MA}-fund.md (T4b, doc tu file Excel Vietstock user upload).

@@ -1,7 +1,7 @@
 ---
 ma: SBT
-ngay_du_lieu_gan_nhat: 2026-12-23
-so_phien_daily: 4695
+ngay_du_lieu_gan_nhat: 2026-12-28
+so_phien_daily: 4698
 ---
 
 # Price Pack — SBT
@@ -25,24 +25,24 @@ Phat hien dong O/H/L/C bat thuong tu nguon CafeF cho ma nay — KHONG dung cac n
 - 2009-02-24: High (1.33) < max(Open,Close) (1.3547)
 
 ## Chi bao tinh san
-- MA20/50/200: 21.49 / 21.33 / 21.43
-- RSI14: 46.4
+- MA20/50/200: 21.50 / 21.25 / 21.42
+- RSI14: 40.7
 - Volume/MA20vol: 0.95x
 - 52w High/Low (dieu chinh): 24.15 / 19.15
 - Dinh/day 52w (CHUA dieu chinh, muc gia tam ly): 25.10 / 20.10
-- OBV: 744218430 (huong 20 phien: tang)
-- VPT: 26565659 (huong 20 phien: tang)
-- MFI14: 63.1
+- OBV: 743139330 (huong 20 phien: tang)
+- VPT: 26563132 (huong 20 phien: tang)
+- MFI14: 52.5
 
 ## Cloudbank metrics (Bulkowski Ch.18)
-- 30-week SMA: 21.77 | Gia hien tai vs SMA: -1.94%
-- ATH (theo lich su co du lieu): 26.81 | Drawdown tu ATH: -20.37%
-- ATL: 1.28 | Hoi phuc tu ATL: 1566.93%
+- 30-week SMA: 21.80 | Gia hien tai vs SMA: -2.31%
+- ATH (theo lich su co du lieu): 26.81 | Drawdown tu ATH: -20.56%
+- ATL: 1.28 | Hoi phuc tu ATL: 1563.02%
 
 ## Cup with Handle metrics (proxy)
-- Khoang cach toi 52w high: -11.59%
-- Do sau tu rim (dinh 90 phien gan nhat): -11.59%
-- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 15.82%
+- Khoang cach toi 52w high: -11.80%
+- Do sau tu rim (dinh 90 phien gan nhat): -11.80%
+- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 10.18%
 
 ## Swing points (ZigZag 5%) — 30 pivot gan nhat
 - 2023-11-27 L 11.28
@@ -85,9 +85,6 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 - L6/L5 (L2026-10-30 -> H2026-12-18): 31.9%
 
 ## Daily — 60 phien gan nhat (date,O,H,L,C,V)
-260930,23.00,23.05,22.75,22.75,1.1M
-261001,22.75,22.75,22.50,22.60,1.1M
-261002,22.60,22.60,22.25,22.30,1.2M
 261005,22.30,22.55,22.20,22.50,1.4M
 261006,22.50,23.10,22.45,22.90,1.3M
 261007,22.90,23.00,22.65,22.80,1.1M
@@ -145,9 +142,11 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261221,21.70,21.70,21.25,21.45,1.1M
 261222,21.40,21.40,21.15,21.40,1.1M
 261223,21.35,21.35,21.15,21.35,1.1M
+261224,21.35,21.35,21.05,21.30,1.1M
+261225,21.30,21.30,21.10,21.30,1.1M
+261228,21.30,21.35,21.10,21.30,1.1M
 
 ## Weekly — 52 tuan gan nhat (date,O,H,L,C,V)
-251226,23.35,23.35,21.75,22.83,2.9M
 251231,22.83,23.72,22.78,23.68,2.7M
 260109,23.68,23.68,22.64,23.02,3.3M
 260116,23.02,23.07,22.59,22.92,3.4M
@@ -198,7 +197,8 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261204,21.20,21.50,21.05,21.50,5.4M
 261211,21.50,21.70,21.30,21.65,5.5M
 261218,21.65,21.80,21.15,21.80,6.4M
-261223,21.70,21.70,21.15,21.35,3.2M
+261225,21.70,21.70,21.05,21.30,5.4M
+261228,21.30,21.35,21.10,21.30,1.1M
 
 ## Monthly — 60 thang gan nhat (date,O,H,L,C,V)
 220128,18.94,20.40,15.05,16.03,100.1M
@@ -260,7 +260,7 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 260930,22.85,23.45,22.25,22.75,23.8M
 261030,22.75,23.25,20.50,20.70,27.6M
 261130,20.70,21.30,20.50,21.30,22.4M
-261223,21.30,21.80,21.10,21.35,19.3M
+261228,21.30,21.80,21.05,21.30,22.6M
 
 ## Gioi han
 - Pack nay CHI co du lieu gia (khong co EPS/BVPS/BCTC) — phan dinh gia Graham dung file rieng data/packs/{MA}-fund.md (T4b, doc tu file Excel Vietstock user upload).

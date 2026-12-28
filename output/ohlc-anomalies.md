@@ -476,7 +476,7 @@ vao dau pack cua ma tuong ung.
 - PVS 2009-03-03: High (4.8552) < max(Open,Close) (4.9368)
 - PVS 2009-02-25: Low (4.7328) > min(Open,Close) (4.6104)
 - PVS 2009-02-24: High (4.692) < max(Open,Close) (4.9368)
-- SAB 2019-09-18: Low (93.2186) > min(Open,Close) (92.0208)
+- SAB 2019-09-18: Low (86.8682) > min(Open,Close) (85.752)
 - SBT 2019-10-08: Low (12.528) > min(Open,Close) (12.4574)
 - SBT 2019-09-18: Low (12.5632) > min(Open,Close) (12.0692)
 - SBT 2019-09-17: Low (12.5632) > min(Open,Close) (12.0692)

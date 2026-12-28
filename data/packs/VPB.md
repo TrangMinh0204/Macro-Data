@@ -1,7 +1,7 @@
 ---
 ma: VPB
-ngay_du_lieu_gan_nhat: 2026-12-23
-so_phien_daily: 2332
+ngay_du_lieu_gan_nhat: 2026-12-28
+so_phien_daily: 2335
 ---
 
 # Price Pack — VPB
@@ -11,24 +11,24 @@ Phat hien dong O/H/L/C bat thuong tu nguon CafeF cho ma nay — KHONG dung cac n
 - 2019-10-07: High (5.6986) < max(Open,Close) (5.7876)
 
 ## Chi bao tinh san
-- MA20/50/200: 19.91 / 21.48 / 21.24
-- RSI14: 32.4
-- Volume/MA20vol: 0.87x
-- 52w High/Low (dieu chinh): 24.95 / 18.35
-- Dinh/day 52w (CHUA dieu chinh, muc gia tam ly): 30.50 / 18.90
-- OBV: 3575423050 (huong 20 phien: tang)
-- VPT: 85147294 (huong 20 phien: giam)
-- MFI14: 34.2
+- MA20/50/200: 19.61 / 21.10 / 21.21
+- RSI14: 27.3
+- Volume/MA20vol: 1.42x
+- 52w High/Low (dieu chinh): 24.95 / 16.95
+- Dinh/day 52w (CHUA dieu chinh, muc gia tam ly): 30.50 / 17.95
+- OBV: 3532142950 (huong 20 phien: giam)
+- VPT: 84456678 (huong 20 phien: giam)
+- MFI14: 25.7
 
 ## Cloudbank metrics (Bulkowski Ch.18)
-- 30-week SMA: 21.29 | Gia hien tai vs SMA: -11.24%
-- ATH (theo lich su co du lieu): 30.32 | Drawdown tu ATH: -37.67%
-- ATL: 4.07 | Hoi phuc tu ATL: 364.33%
+- 30-week SMA: 21.16 | Gia hien tai vs SMA: -15.17%
+- ATH (theo lich su co du lieu): 30.32 | Drawdown tu ATH: -40.80%
+- ATL: 4.07 | Hoi phuc tu ATL: 340.99%
 
 ## Cup with Handle metrics (proxy)
-- Khoang cach toi 52w high: -24.25%
-- Do sau tu rim (dinh 90 phien gan nhat): -22.86%
-- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 13.47%
+- Khoang cach toi 52w high: -28.06%
+- Do sau tu rim (dinh 90 phien gan nhat): -26.73%
+- Uptrend 6 thang truoc (proxy, ~190->90 phien truoc): 8.32%
 
 ## Swing points (ZigZag 5%) — 30 pivot gan nhat
 - 2025-09-24 H 24.63
@@ -60,7 +60,7 @@ Phat hien dong O/H/L/C bat thuong tu nguon CafeF cho ma nay — KHONG dung cac n
 - 2026-11-10 H 22.55
 - 2026-11-26 L 19.70
 - 2026-12-01 H 20.70
-- 2026-12-21 L 18.90 (chua xac nhan)
+- 2026-12-28 L 17.95 (chua xac nhan)
 
 ## Ma tran ty le Fibonacci (7 pivot gan nhat)
 Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6/127.2/161.8% de nhan dien harmonic (viec nay thuoc skill, khong phai script).
@@ -68,12 +68,9 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 - L3/L2 (L2026-11-03 -> H2026-11-10): 40.9%
 - L4/L3 (H2026-11-10 -> L2026-11-26): 211.1%
 - L5/L4 (L2026-11-26 -> H2026-12-01): 35.1%
-- L6/L5 (H2026-12-01 -> L2026-12-21): 180.0%
+- L6/L5 (H2026-12-01 -> L2026-12-28): 275.0%
 
 ## Daily — 60 phien gan nhat (date,O,H,L,C,V)
-260930,22.95,23.40,22.90,23.40,16.8M
-261001,23.40,23.50,23.25,23.30,11.5M
-261002,23.20,23.30,22.80,22.90,13.9M
 261005,22.80,23.00,22.20,23.00,14.2M
 261006,22.95,23.20,22.75,23.20,10.3M
 261007,23.20,23.55,22.95,23.40,15.4M
@@ -131,9 +128,11 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261221,19.75,19.80,18.90,18.90,12.6M
 261222,18.90,19.35,18.80,19.05,14.4M
 261223,19.05,19.10,18.35,18.90,9.6M
+261224,18.50,18.70,18.00,18.30,12.8M
+261225,18.00,18.35,17.55,18.00,14.6M
+261228,18.00,18.40,16.95,17.95,15.8M
 
 ## Weekly — 52 tuan gan nhat (date,O,H,L,C,V)
-251226,22.18,23.15,21.32,21.94,82.8M
 251231,21.94,22.68,21.67,22.33,66.0M
 260109,22.33,23.19,21.48,22.02,139.6M
 260116,22.22,24.52,21.94,22.53,196.3M
@@ -184,7 +183,8 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261204,20.10,21.10,19.95,20.35,58.1M
 261211,20.35,20.45,19.40,19.80,57.6M
 261218,19.90,20.20,19.75,19.75,38.4M
-261223,19.75,19.80,18.35,18.90,36.6M
+261225,19.75,19.80,17.55,18.00,64.0M
+261228,18.00,18.40,16.95,17.95,15.8M
 
 ## Monthly — 60 thang gan nhat (date,O,H,L,C,V)
 220128,16.55,16.80,15.11,16.78,230.7M
@@ -246,7 +246,7 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 260930,21.74,23.60,21.30,23.40,462.3M
 261030,23.40,24.95,22.20,22.95,338.4M
 261130,22.70,22.75,19.50,20.45,273.2M
-261223,20.30,21.10,18.35,18.90,179.7M
+261228,20.30,21.10,16.95,17.95,223.0M
 
 ## Gioi han
 - Pack nay CHI co du lieu gia (khong co EPS/BVPS/BCTC) — phan dinh gia Graham dung file rieng data/packs/{MA}-fund.md (T4b, doc tu file Excel Vietstock user upload).
