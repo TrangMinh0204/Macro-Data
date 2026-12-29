@@ -1,7 +1,7 @@
 ---
 ma: IDV
-ngay_du_lieu_gan_nhat: 2026-12-28
-so_phien_daily: 3457
+ngay_du_lieu_gan_nhat: 2026-12-29
+so_phien_daily: 3458
 ---
 
 # Price Pack — IDV
@@ -12,14 +12,14 @@ Phat hien dong O/H/L/C bat thuong tu nguon CafeF cho ma nay — KHONG dung cac n
 - 2018-07-31: Low (8.5067) > High (8.4798)
 
 ## Chi bao tinh san
-- MA20/50/200: 19.95 / 20.31 / 20.85
+- MA20/50/200: 19.89 / 20.28 / 20.83
 - RSI14: 21.3
 - Volume/MA20vol: 0.47x
 - 52w High/Low (dieu chinh): 23.90 / 18.09
 - Dinh/day 52w (CHUA dieu chinh, muc gia tam ly): 28.40 / 19.00
 - OBV: 664438 (huong 20 phien: tang)
 - VPT: 161042 (huong 20 phien: giam)
-- MFI14: 32.6
+- MFI14: 33.1
 
 ## Cloudbank metrics (Bulkowski Ch.18)
 - 30-week SMA: 20.24 | Gia hien tai vs SMA: -6.13%
@@ -72,7 +72,6 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 - L6/L5 (H2026-11-06 -> L2026-12-28): 102.6%
 
 ## Daily — 60 phien gan nhat (date,O,H,L,C,V)
-260929,19.04,20.66,18.47,20.66,3K
 260930,20.57,20.66,20.57,20.66,500
 261001,20.66,20.76,20.57,20.66,3K
 261002,20.76,20.76,20.18,20.19,800
@@ -132,6 +131,7 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261221,20.10,20.10,19.90,19.90,3K
 261222,19.80,19.80,18.20,19.40,9K
 261228,18.70,19.50,18.60,19.00,2K
+261229,18.90,19.00,18.60,19.00,2K
 
 ## Weekly — 52 tuan gan nhat (date,O,H,L,C,V)
 251231,22.02,22.19,21.78,22.19,10K
@@ -185,7 +185,7 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 261211,20.00,20.57,19.04,19.62,26K
 261218,19.61,20.00,19.23,19.90,35K
 261222,20.10,20.10,18.20,19.40,12K
-261228,18.70,19.50,18.60,19.00,2K
+261229,18.70,19.50,18.60,19.00,5K
 
 ## Monthly — 60 thang gan nhat (date,O,H,L,C,V)
 220128,26.19,29.52,25.27,26.26,631K
@@ -247,7 +247,7 @@ Ty le do dai chan sau / chan lien truoc — doi chieu voi 38.2/50/61.8/78.6/88.6
 260930,20.09,20.66,18.47,20.66,214K
 261030,20.66,22.19,19.99,20.57,126K
 261130,20.57,22.56,19.81,20.09,119K
-261228,19.04,20.57,18.20,19.00,84K
+261229,19.04,20.57,18.20,19.00,86K
 
 ## Gioi han
 - Pack nay CHI co du lieu gia (khong co EPS/BVPS/BCTC) — phan dinh gia Graham dung file rieng data/packs/{MA}-fund.md (T4b, doc tu file Excel Vietstock user upload).
