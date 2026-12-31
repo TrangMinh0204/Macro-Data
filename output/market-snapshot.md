@@ -1,38 +1,38 @@
 ---
-ngay_du_lieu: 2026-12-30
+ngay_du_lieu: 2026-12-31
 nguon: gia_dieu_chinh=OK, index=OK
 ---
 
-# Market Snapshot — 2026-12-30
+# Market Snapshot — 2026-12-31
 
-**VNINDEX**: 1,574.46 (+0.18%)
+**VNINDEX**: 1,579.95 (+0.35%)
 **HNX-INDEX**: 245.72 (+0.61%)
-**VN30 (xap xi, TB gian don 30 ma, KHONG phai index chinh thuc vi thieu trong so free-float)**: +0.28%
+**VN30 (xap xi, TB gian don 30 ma, KHONG phai index chinh thuc vi thieu trong so free-float)**: +0.19%
 
 ## Do rong thi truong (ma tang/giam/dung)
-- HOSE: tang 412 / giam 353 / dung 202 (quet 3173 ma)
-- UPCOM: tang 99 / giam 109 / dung 74 (quet 1113 ma)
+- HOSE: tang 370 / giam 457 / dung 135 (quet 3174 ma)
+- UPCOM: tang 132 / giam 103 / dung 69 (quet 1113 ma)
 
 ## Top 10 khoi luong HOSE
-- SHB: 26,203,500 cp, gia 9.23
-- NVL: 20,193,800 cp, gia 8.60
-- TCB: 16,214,900 cp, gia 18.20
-- SSI: 15,321,400 cp, gia 16.85
-- VIX: 14,409,700 cp, gia 10.50
-- HDB: 13,686,400 cp, gia 20.50
-- VBB: 10,154,700 cp, gia 12.60
-- HPG: 9,782,300 cp, gia 18.25
-- PNJ: 9,775,100 cp, gia 12.55
-- VND: 9,658,200 cp, gia 11.50
+- SHB: 32,931,000 cp, gia 9.30
+- VIX: 31,318,100 cp, gia 10.20
+- HDB: 25,301,600 cp, gia 20.80
+- NVL: 23,976,100 cp, gia 8.00
+- GEX: 20,388,900 cp, gia 17.05
+- HDX: 20,364,100 cp, gia 45.90
+- TCB: 17,403,600 cp, gia 18.35
+- SSI: 16,863,600 cp, gia 16.95
+- VIB: 13,641,700 cp, gia 13.80
+- MSB: 12,348,700 cp, gia 16.20
 
 ## Tong khoi luong / gia tri toan thi truong
-- Tong KL: 466,370,900 cp
-- Tong GT (uoc tinh, don vi nghin dong x cp): 7,366,583,782
+- Tong KL: 629,903,800 cp
+- Tong GT (uoc tinh, don vi nghin dong x cp): 10,570,319,464
 
 ## Ro Vingroup (VIC, VHM, VRE, VPL) — theo doi song song VNINDEX
-- VIC: +0.41%
-- VHM: +1.25%
-- VRE: -0.90%
-- VPL: +0.11%
-- Trung binh gian don ro Vin: +0.22%
-- Khong co phan ky dang chu y voi VNINDEX.
+- VIC: +0.73%
+- VHM: +0.00%
+- VRE: -1.83%
+- VPL: -1.07%
+- Trung binh gian don ro Vin: -0.54%
+- ⚠️ CO PHAN KY: ro Vin va VNINDEX nguoc chieu nhau (lech 0.89pp) — kiem tra kha nang 'xanh vo do long'.
