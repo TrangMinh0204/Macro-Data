@@ -2,7 +2,7 @@
 
 - Trang thai lan chay gan nhat: **OK — da cache thanh cong**
 - Ngay du lieu muc tieu lan nay: 2026-12-31
-- Cache VNINDEX truoc lan chay nay: 2026-12-30
+- Cache VNINDEX truoc lan chay nay: 2026-12-31
 - Chi tiet: Coverage 98.6%, 76 file.
 
 Neu trang thai la PENDING, phien chat tiep theo nen doc file nay va
